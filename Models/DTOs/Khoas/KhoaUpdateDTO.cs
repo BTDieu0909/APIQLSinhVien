@@ -1,0 +1,15 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace APIQLSinhVien.Models.DTOs.Khoas
+{
+    public class KhoaUpdateDTO
+    {
+        public string TenKhoa { get; set; }
+        public string? Mota { get; set; }
+        [DataType(DataType.Date)]
+        public DateTime NgayThanhLap { get; set; }
+
+        [DataType(DataType.Date)]
+        public DateTime? NgayKetThuc { get; set; }
+    }
+}
